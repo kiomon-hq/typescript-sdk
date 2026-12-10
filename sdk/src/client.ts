@@ -1,10 +1,11 @@
 /**
  * Kiomon SDK — client
  *
- * The public vocabulary is the 12 memory-native verbs, mirroring the hosted MCP
- * toolset method-for-method so a developer can move between the two without
- * relearning anything. Every verb maps onto an existing
- * REST endpoint; the SDK adds typing, retries, idempotency and error codes.
+ * The public vocabulary is 12 memory verbs. Eleven map one-to-one to hosted MCP
+ * tools; {@link Kiomon.exploreMemoryGraph} wraps the graph route that MCP reaches
+ * through `get_memory` with `depth` and `relation`. Every verb maps onto an
+ * existing REST endpoint; the SDK adds typing, retries, idempotency and error
+ * codes.
  *
  * Four further verbs — {@link Kiomon.createWorkspace},
  * {@link Kiomon.ingestDocument}, {@link Kiomon.listDocuments} and

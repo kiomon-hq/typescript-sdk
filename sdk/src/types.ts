@@ -2,9 +2,9 @@
  * Kiomon SDK — public types
  *
  * Field names mirror the wire format exactly (`workspace_id`, `memory_id`,
- * `source_refs`). Renaming them in the SDK would break the ability to diff an SDK
- * call against the equivalent MCP tool call, which is the whole point of keeping
- * the two surfaces identical.
+ * `source_refs`). Renaming them would break the ability to diff an SDK call
+ * against the equivalent REST or MCP call; the surfaces share wire names even
+ * where their methods differ.
  *
  * These are the SDK's canonical public contract. The worker's internal types are
  * deliberately not reused here yet — sharing them is a follow-up, not a
